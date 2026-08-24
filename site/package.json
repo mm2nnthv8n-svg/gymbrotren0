@@ -1,0 +1,18 @@
+{
+  "name": "gymbrotren0",
+  "version": "1.0.0",
+  "description": "GYMBRO.TREN0 - Workout Programs & Nutrition Guides",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "esbuild analytics.js --bundle --outfile=analytics-bundle.js --format=iife",
+    "lint": "echo 'No linter configured'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
