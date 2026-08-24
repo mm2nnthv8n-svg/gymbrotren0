@@ -14,11 +14,11 @@ window.SITE_CONFIG = {
     tiktok: "https://www.tiktok.com/@gymbro.tren0",
     tiktokHandle: "@gymbro.tren0",
     instagram: "", // e.g. "https://instagram.com/yourhandle" — leave blank to hide
-    email: "hello@gymbrotren0.com",
+    email: "gymbrotren123@gmail.com",
   },
 
   // Shown on the Contact section. Point this at a real inbox.
-  contactEmail: "hello@gymbrotren0.com",
+  contactEmail: "gymbrotren123@gmail.com",
 
   // ---------------------------------------------------------------------
   // WORKOUT PROGRAMS
@@ -46,7 +46,7 @@ window.SITE_CONFIG = {
         "Exercise substitutions for every lift",
         "Printable progress log",
       ],
-      checkoutUrl: "https://shepshelovich.gumroad.com/l/fbsiks?wanted=true",
+      checkoutUrl: "https://shepshelovich.gumroad.com/l/toaoye?wanted=true",
       previewFile: "previews/beginner-3day-foundations-preview.pdf",
       badge: "Best for beginners",
     },
@@ -68,7 +68,7 @@ window.SITE_CONFIG = {
         "Exercise substitutions for every lift",
         "Printable progress log",
       ],
-      checkoutUrl: "https://shepshelovich.gumroad.com/l/Gymbro?wanted=true",
+      checkoutUrl: "https://shepshelovich.gumroad.com/l/khjww?wanted=true",
       previewFile: "previews/upper-lower-4day-preview.pdf",
       badge: null,
     },
@@ -174,7 +174,7 @@ window.SITE_CONFIG = {
     },
     {
       q: "Can I get a refund?",
-      a: "Reach out at the contact email below within 14 days of purchase and we'll sort it out — replace this with your real refund policy before launch.",
+      a: "If a program isn't right for you, email us within 14 days of purchase and we'll sort it out.",
     },
     {
       q: "How long is each program?",

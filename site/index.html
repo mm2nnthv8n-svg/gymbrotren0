@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GYMBRO.TREN0 — Workout Programs & Nutrition Guides</title>
 <meta name="description" content="Downloadable workout programs and balanced nutrition guides built by @gymbro.tren0. Structured, no-nonsense training plans for every level.">
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,11 +13,10 @@
 <!-- ============================= NAV ============================= -->
 <header class="nav">
   <div class="wrap nav-row">
-    <a href="#home" class="nav-logo"><span class="dot"></span><span id="nav-brand">GYMBRO.TREN0</span></a>
+    <a href="#home" class="nav-logo"><img src="assets/images/logo.png" alt="GYMBRO.TREN0 logo" class="nav-logo-img"><span id="nav-brand">GYMBRO.TREN0</span></a>
     <nav class="nav-links">
       <a href="#programs">Programs</a>
       <a href="#meals">Meal Plans</a>
-      <a href="#bundles">Bundles</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
@@ -30,7 +30,6 @@
     <div class="nav-drawer-inner">
       <a href="#programs">Programs</a>
       <a href="#meals">Meal Plans</a>
-      <a href="#bundles">Bundles</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
@@ -41,6 +40,7 @@
 
 <!-- ============================= HOME / HERO ============================= -->
 <section id="home" class="hero">
+  <div class="hero-bg-photo" aria-hidden="true"></div>
   <div class="hero-grid"></div>
   <div class="hero-rings" aria-hidden="true">
     <svg viewBox="0 0 400 400"><g fill="none" stroke="#FF5C1A" stroke-width="14" opacity="0.5">
@@ -64,7 +64,7 @@
 </section>
 
 <!-- ============================= WORKOUT PROGRAMS ============================= -->
-<section id="programs" class="section">
+<section id="programs" class="section section-programs-bg">
   <div class="wrap">
     <div class="section-head reveal">
       <div class="eyebrow">Workout Programs</div>
@@ -87,32 +87,22 @@
   </div>
 </section>
 
-<!-- ============================= BUNDLES ============================= -->
-<section id="bundles" class="section">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">Bundles</div>
-      <h2 class="section-title">Save when you stack</h2>
-      <p class="section-sub">Bundle programs with the nutrition guide for a complete plan — and a lower price than buying separately.</p>
-    </div>
-    <div class="bundles-grid" id="bundles-grid"></div>
-  </div>
-</section>
-
 <!-- ============================= ABOUT ============================= -->
 <section id="about" class="section" style="background:var(--surface-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
   <div class="wrap">
     <div class="about-grid reveal">
-      <div class="about-photo">[ Your photo goes here — replace this block in index.html with an &lt;img&gt; tag ]</div>
+      <div class="about-photo">
+        <img src="assets/images/about-deadlift.jpg" alt="Training session — deadlift setup" loading="lazy">
+      </div>
       <div class="about-copy">
         <div class="eyebrow">About</div>
         <h2 class="section-title" style="font-size:clamp(26px,6vw,38px);">The plan behind the page</h2>
-        <p>Replace this paragraph with your own story: how long you've trained, what you post on TikTok, and why you built these programs. Keep it short and specific — people respond to real detail, not generic hype.</p>
-        <p>Every program on this site is written the same way I train: structured, progressive, and built to be followed for real — not a screenshot you forget about in a week.</p>
+        <p>I started training the same way most people do — no plan, no structure, just showing up and hoping something changed. Once I put an actual system behind it, everything moved faster. These programs are that system, written down.</p>
+        <p>Everything here mirrors how I train and what I post on <a href="https://www.tiktok.com/@gymbro.tren0" target="_blank" rel="noopener">@gymbro.tren0</a>: push/pull/legs, real coaching cues, and a straightforward way to know when to add weight — no guesswork, no filler exercises.</p>
         <ul class="about-list">
-          <li>Edit this list with your own credentials, experience, or training philosophy.</li>
-          <li>Add certifications here if you have them (and only claims you can back up).</li>
-          <li>Link back to your TikTok so people can see the programs in action.</li>
+          <li>Push/Pull/Legs structure, applied consistently across every program</li>
+          <li>Built from real coaching cues, not generic templates</li>
+          <li>Follow along on TikTok to see the training in action</li>
         </ul>
       </div>
     </div>
@@ -136,7 +126,7 @@
     <div class="contact-card reveal">
       <div class="eyebrow" style="justify-content:center;">Contact</div>
       <h2 class="section-title" style="font-size:clamp(26px,6vw,36px);">Questions before you buy?</h2>
-      <p class="section-sub" style="margin:0 auto;">DM on TikTok or send an email — replace these with your real links in <code>config.js</code>.</p>
+      <p class="section-sub" style="margin:0 auto;">DM on TikTok or send an email — I read every message.</p>
       <a class="btn btn-primary" id="contact-email-btn" href="#">Email us</a>
       <div class="social-row" id="social-row"></div>
     </div>
@@ -146,7 +136,7 @@
 <!-- ============================= FOOTER ============================= -->
 <footer class="footer">
   <div class="wrap footer-row">
-    <div class="nav-logo"><span class="dot"></span><span id="footer-brand">GYMBRO.TREN0</span></div>
+    <div class="nav-logo"><img src="assets/images/logo.png" alt="GYMBRO.TREN0 logo" class="nav-logo-img"><span id="footer-brand">GYMBRO.TREN0</span></div>
     <p class="footer-note">Programs and guides are for general fitness and educational purposes only and are not individualized medical, dietary, or professional training advice. Consult a physician before starting a new exercise or nutrition program. © <span id="year"></span> <span id="footer-brand-2">GYMBRO.TREN0</span>. All rights reserved.</p>
   </div>
 </footer>

@@ -115,7 +115,9 @@
   }
 
   function renderBundles() {
-    $("#bundles-grid").innerHTML = CFG.bundles.map(bundleCardHTML).join("");
+    const grid = $("#bundles-grid");
+    if (!grid) return; // Bundles section not in use
+    grid.innerHTML = CFG.bundles.map(bundleCardHTML).join("");
   }
 
   // ---------------- FAQ ----------------
