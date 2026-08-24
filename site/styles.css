@@ -86,7 +86,7 @@ button{ font-family: inherit; }
 .section-programs-bg::before{
   content:"";
   position:absolute; inset:0;
-  background-image: url("assets/images/dumbbell-rack.jpg");
+  background-image: url("dumbbell-rack.jpg");
   background-size: cover;
   background-position: center;
   opacity: .08;
@@ -171,7 +171,7 @@ button{ font-family: inherit; }
 }
 .hero-bg-photo{
   position:absolute; inset:0;
-  background-image: url("assets/images/hero-gym.jpg");
+  background-image: url("hero-gym.jpg");
   background-size: cover;
   background-position: center 30%;
   opacity: .28;
